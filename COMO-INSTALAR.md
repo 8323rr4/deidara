@@ -9,11 +9,11 @@ projetos `.pbip`, TMDL e PBIR; ver [referencias/powerbi.md](referencias/powerbi.
 Para todos os projetos, clone na pasta de skills do usuário:
 
 ```bash
-git clone https://github.com/tiagocardosobezerra/deidara.git ~/.claude/skills/deidara
+git clone https://github.com/8323rr4/deidara.git ~/.claude/skills/deidara
 ```
 
 ```powershell
-git clone https://github.com/tiagocardosobezerra/deidara.git "$env:USERPROFILE\.claude\skills\deidara"
+git clone https://github.com/8323rr4/deidara.git "$env:USERPROFILE\.claude\skills\deidara"
 ```
 
 Só para um projeto, clone em `.claude/skills/deidara` dentro dele. Sem git,
