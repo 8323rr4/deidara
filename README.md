@@ -1,8 +1,8 @@
-<a href="https://tiagocardosobezerra.github.io/deidara/"><img width="100%" alt="Deidara: primeiro a escultura, depois a explosão. Descreva o painel em português; o gestor aprova o protótipo e, depois do sim, sai o projeto Power BI completo: Painel.pbip, TMDL, PBIR, views SQL e HOMOLOGACAO.md." src="assets/readme/hero.svg" /></a>
+<a href="https://8323rr4.github.io/deidara/"><img width="100%" alt="Deidara: primeiro a escultura, depois a explosão. Descreva o painel em português; o gestor aprova o protótipo e, depois do sim, sai o projeto Power BI completo: Painel.pbip, TMDL, PBIR, views SQL e HOMOLOGACAO.md." src="assets/readme/hero.svg" /></a>
 
 <p align="center">
-  <a href="https://tiagocardosobezerra.github.io/deidara/"><strong>Site do projeto</strong></a> ·
-  <a href="https://tiagocardosobezerra.github.io/deidara/prototipos/faixa-de-kpis.html"><strong>Abrir um protótipo</strong></a> ·
+  <a href="https://8323rr4.github.io/deidara/"><strong>Site do projeto</strong></a> ·
+  <a href="https://8323rr4.github.io/deidara/prototipos/faixa-de-kpis.html"><strong>Abrir um protótipo</strong></a> ·
   <a href="#comece-em-3-passos"><strong>Instalar</strong></a> ·
   <a href="#resultados"><strong>Resultados</strong></a>
 </p>
@@ -17,7 +17,7 @@
   <img alt="Power BI .pbip" src="https://img.shields.io/badge/Power%20BI-.pbip%20(TMDL%20%2B%20PBIR)-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
   <img alt="Python 3.8+" src="https://img.shields.io/badge/python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img alt="Sem dependências" src="https://img.shields.io/badge/depend%C3%AAncias-nenhuma-2ea44f?style=flat-square" />
-  <a href="https://github.com/tiagocardosobezerra/deidara/actions/workflows/testes.yml"><img alt="Testes" src="https://github.com/tiagocardosobezerra/deidara/actions/workflows/testes.yml/badge.svg" /></a>
+  <a href="https://github.com/8323rr4/deidara/actions/workflows/testes.yml"><img alt="Testes" src="https://github.com/8323rr4/deidara/actions/workflows/testes.yml/badge.svg" /></a>
   <img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-blue?style=flat-square" />
 </p>
 
@@ -64,9 +64,9 @@ Nada de "acho que a coluna se chama DATA_ADMISSAO". Se o nome não veio do catá
 
 ## Onze modelos de layout
 
-<a href="https://tiagocardosobezerra.github.io/deidara/#modelos"><img width="100%" alt="Os onze modelos de layout do Deidara, um a um: faixa-de-kpis, coluna-de-kpis, secoes-com-rolagem, trilho-escuro, kpis-clicaveis, historia-longa, executivo, mapa-central, causa-raiz, tabela-lateral e equipes." src="assets/readme/modelos.svg" /></a>
+<a href="https://8323rr4.github.io/deidara/#modelos"><img width="100%" alt="Os onze modelos de layout do Deidara, um a um: faixa-de-kpis, coluna-de-kpis, secoes-com-rolagem, trilho-escuro, kpis-clicaveis, historia-longa, executivo, mapa-central, causa-raiz, tabela-lateral e equipes." src="assets/readme/modelos.svg" /></a>
 
-Uma linha no `argila.json` (`"modelo": "executivo"`) troca o modelo, no protótipo e no `.pbip`. No [site do projeto](https://tiagocardosobezerra.github.io/deidara/#modelos) dá para abrir e clicar em cada um.
+Uma linha no `argila.json` (`"modelo": "executivo"`) troca o modelo, no protótipo e no `.pbip`. No [site do projeto](https://8323rr4.github.io/deidara/#modelos) dá para abrir e clicar em cada um.
 
 ## Resultados
 
@@ -97,11 +97,11 @@ Você precisa do Claude Code (com uma conta do Claude que inclua o Claude Code),
 ### 1. Instale
 
 ```bash
-git clone https://github.com/tiagocardosobezerra/deidara.git ~/.claude/skills/deidara
+git clone https://github.com/8323rr4/deidara.git ~/.claude/skills/deidara
 ```
 
 ```powershell
-git clone https://github.com/tiagocardosobezerra/deidara.git "$env:USERPROFILE\.claude\skills\deidara"
+git clone https://github.com/8323rr4/deidara.git "$env:USERPROFILE\.claude\skills\deidara"
 ```
 
 No claude.ai, suba o zip da skill (veja [COMO-INSTALAR.md](COMO-INSTALAR.md)).
@@ -249,7 +249,7 @@ deidara/
 
 ## Créditos
 
-**Criador:** Tiago Cardoso Bezerra | [tiagocardosobezerra](https://github.com/tiagocardosobezerra)
+**Criador:** Tiago Cardoso Bezerra | [8323rr4](https://github.com/8323rr4)
 
 Batizado em homenagem a Deidara, o artista de Naruto que molda a argila e a faz explodir: aqui, a argila é a especificação do painel, a escultura é o protótipo e a explosão é o projeto completo, só depois do "sim". Naruto e os nomes dos personagens pertencem a Masashi Kishimoto e à Shueisha; o Deidara é um projeto de fã, sem afiliação. Power BI é marca da Microsoft; este projeto não é afiliado à Microsoft.
 
@@ -272,4 +272,4 @@ MIT License, veja [LICENSE](LICENSE) para detalhes.
 
 ---
 
-<p align="center"><strong>Deidara</strong>, primeiro a escultura, depois a explosão. · <a href="https://tiagocardosobezerra.github.io/deidara/">Site do projeto</a></p>
+<p align="center"><strong>Deidara</strong>, primeiro a escultura, depois a explosão. · <a href="https://8323rr4.github.io/deidara/">Site do projeto</a></p>
