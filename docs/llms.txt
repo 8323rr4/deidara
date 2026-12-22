@@ -1,0 +1,21 @@
+# Deidara
+
+> Skill de código aberto do Claude Code para times de indicadores que usam Power BI. A pessoa descreve o painel em português, o gestor aprova um protótipo com números fictícios e só depois do "sim" sai o projeto Power BI (.pbip).
+
+O Deidara trabalha sem acessar os dados: quem tem acesso roda uma receita e só a estrutura da fonte volta. Foi criado pelo Bezerra (8323rr4).
+
+- Fontes: SQL Server, modelo Power BI, Excel, SharePoint, CSV e API.
+- Nomes e funções: todo nome vem do catálogo da fonte e toda função DAX vem do dicionário.
+- Protótipo antes do projeto: um HTML com números fictícios, para o gestor aprovar.
+- Entrega: projeto .pbip com modelo e medidas DAX, views SQL, roteiro de homologação e dicionário de indicadores.
+- Painel antigo: analisa as medidas de um painel que já existe e mostra a versão corrigida.
+
+## Links principais
+
+- [Página do projeto](https://8323rr4.github.io/deidara/): apresentação completa
+- [Guia de instalação](https://github.com/8323rr4/deidara/blob/main/COMO-INSTALAR.md): passo a passo
+- [Código no GitHub](https://github.com/8323rr4/deidara): repositório, com licença MIT
+- [README](https://github.com/8323rr4/deidara/blob/main/README.md): documentação em português
+- [README em inglês](https://github.com/8323rr4/deidara/blob/main/README.en.md): documentação em inglês
+
+O nome é uma homenagem ao personagem de Naruto.
